@@ -1,0 +1,5 @@
+#ENDPOINT CONFIG
+
+node_modules/
+uploads/
+.env
